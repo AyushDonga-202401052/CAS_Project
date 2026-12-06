@@ -1,6 +1,6 @@
 # Visual–Inertial SLAM with Fiducial Landmark Anchors
 
-**IE415 Control of Autonomous Systems: course project, Team 7**
+**IE415 Control of Autonomous Systems: course project, Team 5**
 **Ayush Donga** ([@AyushDonga-202401052](https://github.com/AyushDonga-202401052)) · **Kirtan Chaudhari** ([@kirtan-S111](https://github.com/kirtan-S111))
 
 **Architecture C, phone–laptop hybrid.** An iPhone 16 Pro app that we wrote records camera video, IMU, LiDAR depth and ARKit's pose, all on one clock. It sends each recording over Wi-Fi to a Mac. On the Mac, our own Python estimators run: an error-state EKF with ArUco markers as SLAM landmarks, pose-graph loop closure, and relocalisation in a saved map. A Streamlit dashboard shows the results.
