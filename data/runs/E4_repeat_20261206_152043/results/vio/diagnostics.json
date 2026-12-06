@@ -1,0 +1,30 @@
+{
+ "stats": {
+  "imu_steps": 9044,
+  "vo_used": 639,
+  "vo_rejected": 0,
+  "marker_used": 0,
+  "marker_rejected": 0,
+  "marker_rot_used": 0,
+  "marker_rot_rejected": 0,
+  "markers_initialised": 0,
+  "nis_mean": null,
+  "gyro_bias_final": [
+   -0.00014896350958719227,
+   -0.0017313155445864454,
+   -0.0007348414408932787
+  ],
+  "accel_bias_final": [
+   0.05330969275099996,
+   -0.01838685746915809,
+   -0.010791777174944386
+  ],
+  "relocalised_at_s": null
+ },
+ "loop_events": [],
+ "sigma_p_final": [
+  0.5812384028082983,
+  0.5807344311459272,
+  0.5713148153986677
+ ]
+}

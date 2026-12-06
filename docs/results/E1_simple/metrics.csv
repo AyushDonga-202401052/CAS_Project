@@ -1,0 +1,8 @@
+run,experiment,mode,alignment,ate_rmse_m,ate_mean_m,ate_max_m,heading_err_mean_deg,path_length_m,endpoint_drift_m,drift_pct_of_path,loop_closure_residual_m,revisit_discrepancy_mean_m,revisit_discrepancy_max_m,revisits,runtime_s,sim3_scale
+E1_simple_20261206_144311,E1_simple,arkit,4-DoF whole trajectory,0.0,0.0,0.0,0.0,12.1083,0.0,0.0,0.0,0.0238,0.0238,1,,
+E1_simple_20261206_144311,E1_simple,imu_only,4-DoF whole trajectory,239.4553,208.3997,534.3205,32.5771,12.1083,771.7673,6373.8643,771.708,717.7555,717.7555,1,0.5103,
+E1_simple_20261206_144311,E1_simple,vo_mono,Sim(3) whole trajectory,1.091,1.0097,2.1093,79.1009,12.1083,1.7764,14.6707,1.6764,1.6707,1.6707,1,0.0022,0.367
+E1_simple_20261206_144311,E1_simple,vo_lidar,4-DoF whole trajectory,0.9246,0.8136,2.1952,45.353,12.1083,2.4133,19.9306,2.3912,3.2435,3.2435,1,0.0013,
+E1_simple_20261206_144311,E1_simple,vio,4-DoF whole trajectory,0.1688,0.1532,0.2985,5.1835,12.1083,0.3667,3.0282,0.3762,0.3394,0.3394,1,0.549,
+E1_simple_20261206_144311,E1_simple,slam,4-DoF whole trajectory,0.0378,0.0333,0.1788,1.4379,12.1083,0.0064,0.0525,0.0097,0.0062,0.0062,1,0.8829,
+E1_simple_20261206_144311,E1_simple,slam_pg,4-DoF whole trajectory,0.0896,0.0856,0.2048,1.8102,12.1083,0.0047,0.0385,0.0045,0.0037,0.0037,1,1.2231,

@@ -1,0 +1,9 @@
+IE415 Team 7 - print files (A4, 300 dpi)
+
+marker_00.png ... marker_09.png : room markers, DICT_4X4_50, black square 170 mm. Stick IDs 0-7, keep 8-9 spare.
+checkerboard_9x6_25mm.png        : plain calibration board (only if no ChArUco board).
+charuco_7x5_35mm_26mm.png        : ChArUco calibration board (only if the friends' board is not available).
+
+PRINT: A4, scale 100% / Actual size (NOT fit to page), black & white, thick paper if possible.
+CHECK: the line at the bottom of every page must measure exactly 100 mm.
+Do not cut off the white border around the markers.

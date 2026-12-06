@@ -1,0 +1,8 @@
+run,mode,alignment,ate_rmse_m,ate_mean_m,ate_max_m,heading_err_mean_deg,path_length_m,endpoint_drift_m,drift_pct_of_path,loop_closure_residual_m,revisit_discrepancy_mean_m,revisit_discrepancy_max_m,revisits,runtime_s,sim3_scale
+E2_markerloss_20261206_145650,arkit,4-DoF whole trajectory,0.0,0.0,0.0,0.0,11.3551,0.0,0.0,0.0,0.0078,0.0078,1,,
+E2_markerloss_20261206_145650,imu_only,4-DoF whole trajectory,174.7918,152.0481,388.6958,85.5,11.3551,565.1725,4977.2694,565.2912,517.678,517.678,1,0.4582,
+E2_markerloss_20261206_145650,vo_mono,Sim(3) whole trajectory,1.2809,1.2073,2.0934,89.0849,11.3551,2.227,19.612,2.1176,2.0425,2.0425,1,0.0023,0.307
+E2_markerloss_20261206_145650,vo_lidar,4-DoF whole trajectory,1.8575,1.589,2.8434,102.4787,11.3551,2.4872,21.9036,2.3348,2.8876,2.8876,1,0.0014,
+E2_markerloss_20261206_145650,vio,4-DoF whole trajectory,0.2108,0.2006,0.3261,3.3078,11.3551,0.226,1.9899,0.2409,0.1845,0.1845,1,0.4932,
+E2_markerloss_20261206_145650,slam,4-DoF whole trajectory,0.1192,0.1089,0.23,0.6141,11.3551,0.0265,0.2333,0.0234,0.0065,0.0065,1,0.722,
+E2_markerloss_20261206_145650,slam_pg,4-DoF whole trajectory,0.1186,0.1083,0.2243,0.6123,11.3551,0.0265,0.2332,0.0233,0.0068,0.0068,1,0.5127,

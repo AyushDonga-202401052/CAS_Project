@@ -1,0 +1,27 @@
+{
+  "ios" : "27.0.1",
+  "frames" : 2376,
+  "depth_maps" : 792,
+  "writer_error" : "",
+  "width" : 1920,
+  "clock" : "iOS system uptime (ARFrame.timestamp, CMDeviceMotion.timestamp)",
+  "lidar_depth" : true,
+  "imu_samples" : 9972,
+  "drop_reasons" : {
+    "encoder_busy" : 9,
+    "not_ready" : 5,
+    "timestamp_order" : 0,
+    "append_failed" : 0
+  },
+  "app" : "VIRecorder 1.2",
+  "synthetic" : false,
+  "device" : "iPhone iPhone17,1",
+  "height" : 1440,
+  "video" : "video.mp4",
+  "writer_status" : 2,
+  "created" : "2026-12-05T13:23:37Z",
+  "fps" : 30,
+  "depth_every" : 3,
+  "dropped_frames" : 14,
+  "imu" : "CMDeviceMotion 100 Hz: specific force -(gravity+userAcceleration)*9.81, rotationRate"
+}

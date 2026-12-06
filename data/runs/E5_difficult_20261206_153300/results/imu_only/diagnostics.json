@@ -1,0 +1,30 @@
+{
+ "stats": {
+  "imu_steps": 3170,
+  "vo_used": 0,
+  "vo_rejected": 0,
+  "marker_used": 0,
+  "marker_rejected": 0,
+  "marker_rot_used": 0,
+  "marker_rot_rejected": 0,
+  "markers_initialised": 0,
+  "nis_mean": null,
+  "gyro_bias_final": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "accel_bias_final": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "relocalised_at_s": null
+ },
+ "loop_events": [],
+ "sigma_p_final": [
+  152.00477319910635,
+  140.42275748984102,
+  45.15399983390432
+ ]
+}

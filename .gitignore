@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+ios/VIRecorder.xcodeproj/xcuserdata/
+ios/VIRecorder.xcodeproj/project.xcworkspace/xcuserdata/
+# large raw data (keep CSVs, results and metadata)
+data/runs/*/video.mp4
+data/runs/*/depth/
+data/runs/*/results/frontend.pkl
+data/runs/SYN_*/
+data/runs/_import_tmp/
+data/inbox/
+data/upload_server.log
+# test / aborted recordings kept locally only
+data/archive/
+# unzipped duplicates of the print zip
+print/IE415_team7_print/
+print/IE415_team7_print 2/
+print/IE415_team7_print.zip

@@ -1,0 +1,6 @@
+experiment,run,frames,dropped_frames,imu_samples,depth_maps,detection_rate,longest_no_marker_s,marker_updates,marker_rejected,markers
+E1_simple,E1_simple_20261206_144311,3159,0,10524,1053,0.871,3.33,2742,0,8
+E2_markerloss,E2_markerloss_20261206_145650,2815,0,9382,939,0.708,12.27,1986,0,8
+E3_loop,E3_loop_20261206_151154,3148,0,10488,1050,0.78,4.33,2448,1,8
+E4_repeat,E4_repeat_20261206_152043,2090,0,6965,697,0.783,3.5,1629,0,8
+E5_difficult,E5_difficult_20261206_153300,734,0,2447,245,0.693,1.57,419,82,8

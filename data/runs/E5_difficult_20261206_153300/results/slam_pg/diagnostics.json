@@ -1,0 +1,11 @@
+{
+ "posegraph": {
+  "poses": 123,
+  "markers": 8,
+  "marker_factors": 86,
+  "cost_initial": 12839.048287960015,
+  "cost_final": 56.82472402196295,
+  "nfev": 40,
+  "status": 0
+ }
+}
